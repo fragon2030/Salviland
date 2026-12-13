@@ -1,0 +1,13 @@
+name = "mi mod pack"
+author = "Frago"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "57e1e29af0bd4a45bc9240d7b4ecfd9af4df9f0a1424d17618134262934e0e7f"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"
